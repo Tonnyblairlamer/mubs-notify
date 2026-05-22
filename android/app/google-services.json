@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "172295439752",
+    "project_id": "mubs-noticeboard",
+    "storage_bucket": "mubs-noticeboard.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172295439752:android:93e0c50d98daa60b4ce63d",
+        "android_client_info": {
+          "package_name": "com.example.mubs_noticeboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWj-g7B2j_7-o6JhdSfW5YiXFN2GndvOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172295439752:android:376d538f2813f0bd4ce63d",
+        "android_client_info": {
+          "package_name": "com.mubs.mubs_noticeboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWj-g7B2j_7-o6JhdSfW5YiXFN2GndvOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
